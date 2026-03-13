@@ -19,8 +19,6 @@ Zaman ve token tasarrufu yapar.
 ```
 agent-md-maintainer/
 ├── SKILL.md
-├── agents/
-│   └── openai.yaml
 └── references/
     └── agent-md-example.md
 ```
